@@ -1,0 +1,39 @@
+
+# Navigation and lists (eza instead of ls)
+alias 'l=eza'
+alias ls="eza --icons --group-directories-first"
+alias ll="eza -l --icons --git --group-directories-first"
+alias la="eza -a --icons --git --group-directories-first"
+alias lla="eza -la --icons --git --group-directories-first"
+alias tree='eza --tree --icons --git --group-directories-first --ignore-glob="node_modules|cache|.git"'
+alias treea='eza -a --tree --icons --git --group-directories-first --ignore-glob="node_modules|cache|.git"'
+
+alias '..=cd ..'
+alias '...=cd ../..'
+alias '....=cd ../../..'
+alias '~=cd ~'
+
+# Reading files (bat instead of cat)
+alias cat="bat"
+
+# Search
+alias rg="rg --color=auto"
+
+# Vim / Neovim
+alias v="nvim"
+alias vim="nvim"
+
+# Play safe!
+alias 'rm=rm -iv'
+alias 'mv=mv -iv'
+alias 'cp=cp -iv'
+alias "chmod=chmod -c"
+alias "chown=chown -c"
+
+# For convenience
+alias 'mkdir=mkdir -p'
+
+# Typing errors...
+alias 'cd..=cd ..'
+alias 'cd~=cd ~'
+alias 'sl=ls'
