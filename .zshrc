@@ -44,3 +44,4 @@ bindkey '^[[B' history-substring-search-down
 
 # Added by Antigravity CLI installer
 export PATH="/Users/pawlyk/.local/bin:$PATH"
+export PATH="$HOME/.tools:$PATH"
