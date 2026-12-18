@@ -9,7 +9,7 @@ See [KEYBINDINGS.md](./KEYBINDINGS.md) for a full list of shortcuts and aliases.
 1. Backup your dot files if need.
 2. Install packages and requarements:
     - install main packages and tools `brew install neovim tmux starship pyenv uv eza bat zsh-completions`;
-    - install tools for the fast searching and code navigation `brew install ripgrep fd fzf fzf-tab zoxile`;
+    - install tools for the fast searching and code navigation `brew install ripgrep fd fzf fzf-tab zoxide`;
     - install zsh plugins `brew install zsh-autosuggestions zsh-syntax-highlighting zsh-history-substring-search`
     - install LSP server and all needed pluging for it `uv tool install "python-lsp-server[all]" --with pylsp-mypy --with python-lsp-ruff`;
     - install font `curl -L https://github.com/ryanoasis/nerd-fonts/releases/latest/download/Meslo.zip -o /tmp/Meslo.zip && unzip -qo /tmp/Meslo.zip -d ~/Library/Fonts/ && rm /tmp/Meslo.zip`;
